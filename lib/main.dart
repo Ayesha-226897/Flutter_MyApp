@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:lab_1/block.dart';
 
 void main() {
   runApp(const MyApp());
@@ -9,6 +10,7 @@ class MyApp extends StatelessWidget {
 
   //Declaring a function
   void doSomething() {
+    //print hello
     print("Hello World");
   }
 
@@ -63,81 +65,33 @@ class MyApp extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 40),
-              Padding(
+              const Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 20),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Container(
-                      width: 110,
-                      padding: const EdgeInsets.all(10),
-                      decoration: BoxDecoration(
-                        color: Colors.teal.shade100,
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Image.asset(
-                            'assets/images/image.png',
-                            width: 90,
-                            height: 90,
-                            fit: BoxFit.cover,
-                          ),
-                          const SizedBox(height: 30),
-                          const Text("100%"),
-                          const SizedBox(height: 30),
-                          const Text("Music"),
-                        ],
-                      ), 
+                    Block(
+                      "Music",
+                      "assets/images/image.png",
+                      colour: Colors.green,
+                      number: 19,
                     ),
-                    Container(
-                      width: 110,
-                      padding: const EdgeInsets.all(10),
-                      decoration: BoxDecoration(
-                        color: Colors.teal.shade100,
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Image.asset(
-                            'assets/images/food.jpg',
-                            width: 90,
-                            height: 90,
-                            fit: BoxFit.cover,
-                          ),
-                          const SizedBox(height: 30),
-                          const Text("100%"),
-                          const SizedBox(height: 30),
-                          const Text("Food"),
-                        ],
-                      ), 
+                    Block(
+                      "Travel",
+                      "assets/images/travel.jpg",
+                      colour: Colors.green,
                     ),
-                    Container(
-                      width: 110,
-                      padding: const EdgeInsets.all(10),
-                      decoration: BoxDecoration(
-                        color: Colors.teal.shade100,
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Image.asset(
-                            'assets/images/travel.jpg',
-                            width: 90,
-                            height: 90,
-                            fit: BoxFit.cover,
-                          ),
-                          const SizedBox(height: 30),
-                          const Text("100%"),
-                          const SizedBox(height: 30),
-                          const Text("Travel"),
-                        ],
-                      ), 
+                    Block(
+                      "Food",
+                      "assets/images/food.jpg",
+                      colour: Colors.green,
                     ),
-                  ]
+                    Block(
+                      "bla bla bla",
+                      "assets/images/image.png",
+                      colour: Colors.purpleAccent,
+                    ),
+                  ],
                 )
               )
             ],

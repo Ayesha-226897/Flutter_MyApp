@@ -5,11 +5,13 @@ import 'package:lab_1/components/mood_selector.dart';
 class HomePage extends StatelessWidget {
   final bool isDarkMode;
   final void Function() onToggleTheme;
+  final Widget someBar;
 
   const HomePage({
     super.key,
     required this.isDarkMode,
     required this.onToggleTheme,
+    required this.someBar,
   });
 
   //Declaring a function
@@ -47,7 +49,7 @@ class HomePage extends StatelessWidget {
                 fit: BoxFit.cover,
               )
             ),
-            const SizedBox(height: 20),
+            const SizedBox(height: 10),
             const Text(
               "Ayesha",
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 30),
@@ -73,11 +75,11 @@ class HomePage extends StatelessWidget {
                 ],
               ),
             ),
-            const SizedBox(height: 40),
+            const SizedBox(height: 20),
 
             const MoodSelector(),
 
-            const SizedBox(height: 40),
+            const SizedBox(height: 20),
             
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 20),
@@ -111,6 +113,7 @@ class HomePage extends StatelessWidget {
           ],
         ),
       ),
+      bottomNavigationBar: someBar,
     );
   }
 }
